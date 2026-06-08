@@ -1,0 +1,143 @@
+.latest-matches-heading {
+  color: #ffffff;
+  font-family: 'Bree Serif';
+  font-size: 20px;
+  font-weight: 500;
+  margin-right: auto;
+}
+
+.latest-match-container {
+  width: 100%;
+  background-color: #0f172a;
+  background-size: cover;
+  border-radius: 15px;
+}
+
+.match-top-info-container {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 3px solid #475569;
+}
+
+.competing-team-info-container {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+}
+
+.competing-team {
+  color: #ffffff;
+  font-family: 'Bree Serif';
+  font-size: 21px;
+  font-weight: 500;
+}
+
+.date {
+  color: #ffffff;
+  font-family: 'Bree Serif';
+  font-size: 20px;
+  font-weight: 500;
+}
+
+.venue {
+  color: #ffffff;
+  font-family: 'Bree Serif';
+  font-size: 17px;
+  font-weight: 500;
+}
+
+.result {
+  color: #ffffff;
+  font-family: 'Bree Serif';
+  font-size: 17px;
+  font-weight: 500;
+}
+
+.competing-team-logo {
+  height: 75px;
+  width: 75px;
+  margin-right: 20px;
+}
+
+.match-bottom-info-container {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+}
+
+.match-bottom-info-heading {
+  color: #ffffff;
+  font-family: 'Bree Serif';
+  font-size: 17px;
+  font-weight: 500;
+}
+
+.match-bottom-info-texts {
+  color: #ffffff;
+  font-family: 'Bree Serif';
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.recent-matches-list-container {
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  text-align: center;
+}
+
+@media screen and (min-width: 768px) {
+  .latest-match-container {
+    display: flex;
+    justify-content: space-between;
+    flex-direction: row;
+  }
+
+  .match-top-info-container {
+    width: 60%;
+    order: 1;
+  }
+
+  .competing-team-logo {
+    width: 50%;
+    height: 40%;
+    margin-left: 20px;
+    order: 2;
+  }
+
+  .match-bottom-info-container {
+    text-align: right;
+    width: 30%;
+    order: 3;
+  }
+
+  .competing-team {
+    font-size: 24px;
+  }
+
+  .date {
+    font-size: 22px;
+  }
+
+  .venue {
+    font-size: 19px;
+  }
+
+  .result {
+    font-size: 19px;
+  }
+
+  .match-bottom-info-heading {
+    font-size: 21px;
+  }
+
+  .match-bottom-info-texts {
+    font-size: 19px;
+  }
+}

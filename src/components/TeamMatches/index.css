@@ -1,0 +1,45 @@
+.RCB {
+  background-image: linear-gradient(#a4261d, #1e293b);
+}
+
+.KKR {
+  background-image: linear-gradient(#5755a7, #1e293b);
+}
+
+.KXP {
+  background-image: linear-gradient(#d91c1f, #1e293b);
+}
+
+.CSK {
+  background-image: linear-gradient(#f7db00, #1e293b);
+}
+
+.RR {
+  background-image: linear-gradient(#da237b, #1e293b);
+}
+
+.MI {
+  background-image: linear-gradient(#13418b, #1e293b);
+}
+
+.SRH {
+  background-image: linear-gradient(#f26d22, #1e293b);
+}
+
+.DC {
+  background-image: linear-gradient(#4f5db0, #1e293b);
+}
+
+.team-matches-container {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.team-banner-url {
+  height: 100%;
+  width: 100%;
+}
